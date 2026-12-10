@@ -22,7 +22,7 @@ APP_DESCRIPTION = (
 )
 
 # You can set this environment variable, or enter the link when the bot starts.
-DEFAULT_DOWNLOAD_URL = os.getenv("APP_DOWNLOAD_URL", "").strip()
+DEFAULT_DOWNLOAD_URL = os.getenv("https://github.com/vexodev-app/Fire-pranker-2.0/releases/download/Fire_pranker/FIRE.PRANKER.2.0_2.3.2.apk", "").strip()
 
 
 async def start(update: Update, context: ContextTypes.DEFAULT_TYPE) -> None:
@@ -53,7 +53,7 @@ def ask_value(prompt: str, default: str = "") -> str:
 
 
 def main() -> None:
-    token = os.getenv("TELEGRAM_BOT_TOKEN", "").strip()
+    token = os.getenv("9037256075:AAHuCbDczdXZlKEQNetbQ3PsmfFVVrL1PsM", "").strip()
     if not token:
         token = ask_value("Enter your Telegram Bot Token: ")
 
